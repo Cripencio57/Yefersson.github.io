@@ -1,0 +1,182 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="img/flowers.png" type="image/x-icon">
+  <title>Flowers</title>
+
+  <style>
+    body {
+      background-color: #afad2c;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .texto-brillante {
+      font-size: 96px;
+      color: #fff;
+      text-shadow: 0 0 5px yellow, 0 0 10px yellow, 0 0 20px yellow,
+                   0 0 40px yellow, 0 0 80px yellow;
+      animation: brillo 2s infinite alternate;
+      font: oblique bold 120% cursive;
+      margin-top: -10px;
+    }
+
+    @keyframes brillo {
+      from {
+        text-shadow: 0 0 5px yellow, 0 0 10px yellow;
+      }
+      to {
+        text-shadow: 0 0 20px yellow, 0 0 40px yellow, 0 0 80px yellow;
+      }
+    }
+
+    .greetings {
+      font-size: 3.5rem; 
+      margin-bottom: 0.5rem;
+      color: yellow;
+    }
+
+    .description {
+      margin-bottom: 2rem;
+      text-align: center;
+    }
+
+    .boton-flor {
+      font-size: 20px;
+      color: #fff;
+      background: linear-gradient(45deg, #f1c40f, #f39c12);
+      border: none;
+      padding: 14px 30px;
+      border-radius: 50px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-decoration: none;
+    }
+
+    .boton-flor:hover {
+      transform: scale(1.05);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.4);
+    }
+
+    .flores {
+      position: absolute;
+      width: 90%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .flores span {
+      position: absolute;
+      font-size: 30px;
+      animation: flotar 10s linear infinite;
+      color: #f1c40f;
+    }
+
+    @keyframes flotar {
+      0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-100vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="greetings">
+    <span>🌻</span>
+    <span>💛</span>
+    <span>🌻</span>
+  </div>
+
+  <div class="description">
+    <span class="texto-brillante">TUS FLORECITAS :)</span>
+  </div>
+
+
+
+
+
+<body>
+
+  <button class="boton-flor" href="flower.html" onclick="irAPagina()">CLICK AQUÍ</button>
+
+  <script>
+    function irAPagina() {
+      document.body.classList.add("fade-out");
+      setTimeout(() => {
+        window.location.href = "flower.html";
+      }, 800); // Espera 800 ms antes de cambiar
+    }
+  </script>
+
+  <div class="flores">
+    <span style="left: 10%; animation-delay: 1s;">🌼</span>
+    <span style="left: 30%; animation-delay: 3s;">🌼</span>
+    <span style="left: 50%; animation-delay: 5s;">🌼</span>
+    <span style="left: 70%; animation-delay: 7s;">🌼</span>
+    <span style="left: 90%; animation-delay: 9s;">🌼</span>
+  </div>
+</body>
+</html>
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Index 1</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: sans-serif;
+      transition: opacity 0.8s ease;
+    }
+
+    .fade-out {
+      opacity: 0;
+    }
+
+    button {
+      font-size: 24px;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 30px;
+      background: #afad2c;;
+      color: white;
+      cursor: pointer;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #f39c12;
+    }
+
+
